@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ruchi\\ChessGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\chessboardplacementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chessboardplacementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|c:\\users\\ruchi\\chessgame\\assets\\scripts\\chessplayerplacementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chessplayerplacementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\rook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\queen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\queen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\pieceselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pieceselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\piecefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\piecefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\pawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\king.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\king.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\chesspiece.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chesspiece.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\chessgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chessgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|c:\\users\\ruchi\\chessgame\\assets\\scripts\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chessboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|C:\\Users\\ruchi\\ChessGame\\assets\\scripts\\bishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543010D5-7FF0-79F0-4C3E-C603B903A804}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChessPlayerPlacementHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessPlayerPlacementHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChessPlayerPlacementHandler.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessPlayerPlacementHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChessPlayerPlacementHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:34:06.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChessBoardPlacementHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessBoardPlacementHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChessBoardPlacementHandler.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessBoardPlacementHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChessBoardPlacementHandler.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:24:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rook.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Rook.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rook.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Rook.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:47.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Queen.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Queen.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Queen.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Queen.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Queen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:47.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PieceSelector.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\PieceSelector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PieceSelector.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\PieceSelector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PieceSelector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:47.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PieceFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\PieceFactory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PieceFactory.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\PieceFactory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PieceFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:46.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pawn.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Pawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Pawn.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Pawn.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Pawn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:46.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Knight.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Knight.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Knight.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Knight.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Knight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:45.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "King.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\King.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\King.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\King.cs",
+              "RelativeToolTip": "Assets\\Scripts\\King.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:44.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChessPiece.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessPiece.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChessPiece.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessPiece.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChessPiece.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:44.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChessGameManager.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessGameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChessGameManager.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessGameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChessGameManager.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAA3wCYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:43.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChessBoard.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessBoard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChessBoard.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\ChessBoard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChessBoard.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAcwNIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:43.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bishop.cs",
+              "DocumentMoniker": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Bishop.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bishop.cs",
+              "ToolTip": "C:\\Users\\ruchi\\ChessGame\\Assets\\Scripts\\Bishop.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bishop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:01:40.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
